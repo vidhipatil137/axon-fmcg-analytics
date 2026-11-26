@@ -1,5 +1,3 @@
-# axon-fmcg-analytics
-Axon FMCG sales analytics: Excel and Tableau dashboards with SQL verification
 # Axon FMCG Analytics
 
 Sales analytics project on 2 years of FMCG data (2023-2024). Part of the ExcelR capstone (P1457, Group 5). I built the dashboards in Excel and Tableau and checked every number with SQL.
@@ -55,8 +53,4 @@ SELECT ROUND(SUM(total_amount), 2) FROM sales_clean WHERE YEAR(sale_date) = 2024
 
 ## Tools
 
-Excel, SQL (MySQL), Tableau Public. Power BI coming soon.
-
-## Status
-
-CEO Dashboard is complete in Excel and Tableau. Supply Chain dashboard and Power BI version are in progress.
+Excel, SQL (MySQL), Tableau Public.
